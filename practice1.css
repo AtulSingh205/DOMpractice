@@ -1,0 +1,9 @@
+.box{
+    height: 82px;
+    width: 80px;
+    border: 2px solid black;
+    text-align: center;
+    padding-top: 42px;
+    margin: 2px;
+    background-color: rgb(67, 43, 226);
+}
